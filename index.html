@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="pessoal">
+                <form class="form-pessoal">
+                    <h1>Dados Pessoais</h1>
+                    <input id="nome" type="text" name="nome" placeholder="Nome Completo" required>
+                    <input id="email" type="email" name="email" placeholder="Email" required>
+                </form>
+            </div>
+            <div class="endereco">
+                <form class="form-endereco">
+                    <h1>Endereço</h1>
+                    <input id="cep" name="cep" type="text" placeholder="CEP" required>
+                    <button id="cepBotao" name="cepBotao" type="button" id="cepBotao">Buscar CEP</button>
+                    <input id="logradouro" name="logradouro" type="text" placeholder="Endereço" required>
+                    <input id="bairro" name="bairro" type="text" placeholder="Bairro" required>
+                    <input id="cidade" name="cidade" type="text" placeholder="Cidade" required>
+                    <input id="estado" name="estado" type="text" placeholder="Estado" required>
+                    <input id="numero" name="numero" type="number" placeholder="Número" required>
+                    <button type="submit" onclick="cadastrar()">Cadastrar</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
